@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="https://images.unsplash.com/photo-1748712308129-1d200044113d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxodW1hbiUyMHNrZWxldG9uJTIwYW5hdG9teXxlbnwxfHx8fDE3Nzk3MTQ4MDh8MA&ixlib=rb-4.1.0&q=80&w=100" alt="Bone" class="logo-img">
+                <span>Skeletal System</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="functions.html">Functions</a></li>
+                <li><a href="anatomy.html">Anatomy</a></li>
+                <li><a href="facts.html">Facts</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+        </div>
+    </nav>    
+
+<!-- Interactive Facts -->
+    <section id="facts" class="facts">
+        <div class="container">
+            <h2>Fascinating Facts</h2>
+            <div class="facts-grid">
+                <div class="fact-card" onclick="flipCard(this)">
+                    <div class="fact-inner">
+                        <div class="fact-front">
+                            <h3>Strongest Bone</h3>
+                            <p>Click to reveal</p>
+                        </div>
+                        <div class="fact-back">
+                            <p>The femur (thigh bone) is the longest and strongest bone in the human body, capable of supporting 30 times the weight of a person's body.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fact-card" onclick="flipCard(this)">
+                    <div class="fact-inner">
+                        <div class="fact-front">
+                            <h3>Smallest Bone</h3>
+                            <p>Click to reveal</p>
+                        </div>
+                        <div class="fact-back">
+                            <p>The stapes bone in the middle ear is the smallest bone, measuring only 2-3 millimeters in length.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fact-card" onclick="flipCard(this)">
+                    <div class="fact-inner">
+                        <div class="fact-front">
+                            <h3>Bone Renewal</h3>
+                            <p>Click to reveal</p>
+                        </div>
+                        <div class="fact-back">
+                            <p>Your skeleton completely replaces itself approximately every 10 years through a process called bone remodeling.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fact-card" onclick="flipCard(this)">
+                    <div class="fact-inner">
+                        <div class="fact-front">
+                            <h3>Hand Bones</h3>
+                            <p>Click to reveal</p>
+                        </div>
+                        <div class="fact-back">
+                            <p>Each hand contains 27 bones. Combined with your feet, your hands and feet contain more than half of all bones in your body!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h3>References</h3>
+            <div class="citations">
+                <p>Cleveland Clinic. (2024). <i>Skeletal system: What it is, function, care & anatomy</i>. https://my.clevelandclinic.org/health/body/21048-skeletal-system</p>
+                <p>Encyclopædia Britannica. (2024). <i>Human skeleton: Parts, functions, diagram, & facts</i>. https://www.britannica.com/science/human-skeleton</p>
+                <p>Innerbody Research. (2024). <i>Interactive guide to the skeletal system</i>. https://www.innerbody.com/image/skelfov.html</p>
+                <p>National Cancer Institute. (2024). <i>Introduction to the skeletal system</i>. SEER Training Modules. https://training.seer.cancer.gov/anatomy/skeletal/</p>
+                <p>OpenStax. (2024). <i>The functions of the skeletal system</i>. In <i>Anatomy and physiology 2e</i>. https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Skeletal System Educational Website. Created for educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
